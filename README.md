@@ -6,7 +6,6 @@ For 20 years I have been training new talent in technology, combining software l
 
 ## Featured projects
 - **RAG per student group** — a retrieval-augmented assistant whose knowledge base, tone and depth adapt to each class group (Python, FastAPI, LlamaIndex, pgvector)
-- **Guardiões da Energia** — ESP32-S3 challenge teaching residential electrical installations through IoT
 - **EdukaCode** — educational podcast "Palavras que movem o mundo"
 - **Books** — *sophIA: Artificial Intelligence and a Philosophical Dialogue* (in progress) · *Linguagem C — Direto ao Ponto*
 

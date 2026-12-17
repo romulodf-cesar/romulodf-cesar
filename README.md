@@ -1,6 +1,6 @@
 # Rômulo Cesar Silvestre Leite
 
-**Programming & IoT Instructor at SENAI-DF (since 2005) · AI and Data Science postgraduate · Master's candidate in Computational Modeling (SENAI CIMATEC)**
+**Programming & IoT Instructor at SENAI-DF (since 2005) · AI and Data Science postgraduate *
 
 For 20 years I have been training new talent in technology, combining software logic and architecture with hands-on development. My current research interest is **interactive learning environments**: adaptive cognitive systems that support programming and IoT students, validated in my own classes.
 
